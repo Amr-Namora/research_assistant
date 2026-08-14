@@ -1,0 +1,44 @@
+{
+  "conversations": [
+    {
+      "timestamp": "2026-08-14T01:58:25.342133",
+      "question": "What is the Multi-Head Attention mechanism?",
+      "answer_summary": "Based on the provided excerpts from the paper 'attention_is_all_you_need', the Multi-Head Attention mechanism is described as follows:\n\n**Definition and Structure**\nMulti-Head Attention consists of se...",
+      "sources_used": [
+        "attention_is_all_you_need",
+        "attention_is_all_you_need",
+        "attention_is_all_you_need",
+        "attention_is_all_you_need",
+        "attention_is_all_you_need"
+      ]
+    },
+    {
+      "timestamp": "2026-08-14T02:03:19.144310",
+      "question": "What is the formula for calculating kinetic energy?",
+      "answer_summary": "The provided excerpts do not contain information regarding the formula for calculating kinetic energy.",
+      "sources_used": [
+        "attention_is_all_you_need",
+        "attention_is_all_you_need",
+        "attention_is_all_you_need",
+        "attention_is_all_you_need",
+        "attention_is_all_you_need"
+      ]
+    },
+    {
+      "timestamp": "2026-08-14T02:16:02.735239",
+      "question": "hi",
+      "answer_summary": "Hello. Please provide a research-related question, and I will answer it using the provided excerpts from your papers.",
+      "sources_used": [
+        "attention_is_all_you_need",
+        "attention_is_all_you_need",
+        "attention_is_all_you_need",
+        "attention_is_all_you_need",
+        "attention_is_all_you_need"
+      ]
+    }
+  ],
+  "papers_read": [
+    "attention_is_all_you_need"
+  ],
+  "last_session": "2026-08-14T02:16:02.735579"
+}
